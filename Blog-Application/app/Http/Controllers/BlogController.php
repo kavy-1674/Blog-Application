@@ -15,7 +15,7 @@ class BlogController extends Controller
 {
     public function indexed()
     {
-        return "hello";
+        return "Hello kavy";
     }
 
     public function postDelete($id){
