@@ -13,6 +13,11 @@ use Illuminate\Support\Facades\Validator;
 
 class BlogController extends Controller
 {
+    public function indexed()
+    {
+        return "hello";
+    }
+
     public function postDelete($id){
         $post = Post::findOrFail($id);
         $post->delete();
